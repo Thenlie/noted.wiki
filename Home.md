@@ -14,3 +14,11 @@ arch -x86_64 pod install
 ```
 
 Running on a Device: https://reactnative.dev/docs/running-on-device
+
+## Packages:
+
+https://reactnavigation.org/
+
+https://github.com/th3rdwave/react-native-safe-area-context
+
+https://github.com/software-mansion/react-native-screens
